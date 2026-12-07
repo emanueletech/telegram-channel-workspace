@@ -75,7 +75,7 @@ Then open <http://localhost:1234/?demo> for the offline demo, or <http://localho
 
 ## 🧩 The code
 
-The change is one commit on top of Telegram Web A: [read it on GitHub](https://github.com/emanueletech/telegram-tt/commit/2734b4a) or browse the [`channel-workspace` branch](https://github.com/emanueletech/telegram-tt/tree/channel-workspace). The same diff is in [`changes.patch`](./changes.patch).
+The change sits on top of Telegram Web A: [read the full diff on GitHub](https://github.com/emanueletech/telegram-tt/compare/f67802b...channel-workspace) or browse the [`channel-workspace` branch](https://github.com/emanueletech/telegram-tt/tree/channel-workspace). The same diff is in [`changes.patch`](./changes.patch).
 
 | Part | Files |
 |---|---|
@@ -116,6 +116,6 @@ Proposta di una nuova funzione per Telegram: un **workspace per gli admin dei ca
 
 **Provala subito, senza account:** [emanueletech.github.io/telegram-channel-workspace](https://emanueletech.github.io/telegram-channel-workspace/). È il vero Telegram Web A con questa modifica, in funzione offline su un canale di esempio: apri **Emanuele Tech** e poi il pulsante del workspace accanto alla ricerca.
 
-Il codice è una modifica a Telegram Web A ([commit](https://github.com/emanueletech/telegram-tt/commit/2734b4a), [`changes.patch`](./changes.patch)), attiva solo con `FEATURE_PREVIEW`. La proposta dei metodi server è in [`docs/proposal.md`](./docs/proposal.md).
+Il codice è una modifica a Telegram Web A ([diff](https://github.com/emanueletech/telegram-tt/compare/f67802b...channel-workspace), [`changes.patch`](./changes.patch)), attiva solo con `FEATURE_PREVIEW`. La proposta dei metodi server è in [`docs/proposal.md`](./docs/proposal.md).
 
 <p align="center"><sub>⭐ If your channel would use this, a star helps the proposal get noticed.</sub></p>
