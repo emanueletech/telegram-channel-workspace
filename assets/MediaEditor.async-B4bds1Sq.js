@@ -1,2 +1,0 @@
-import{Vg as e}from"./animatedAssets-BoyDan-H.js";import{n as t,t as n}from"./useModuleLoader-BAO-LYNs.js";var r=r=>{let i=n(t.Extra,`MediaEditor`,!r.isOpen);return i?e(i,{...r}):void 0};export{r as t};
-//# sourceMappingURL=MediaEditor.async-B4bds1Sq.js.map

@@ -1,2 +1,0 @@
-import{Vg as e,Vh as t}from"./animatedAssets-BoyDan-H.js";var n={root:`_3RXUk6yQ`,plain:`G-Li9zMl`,clickable:`CTTAqxJx`,inline:`_0UXSgTGw`},r=({children:r,className:i,isPlain:a,inline:o,onClick:s,onMouseDown:c})=>e(`div`,{className:t(n.root,a&&n.plain,s&&n.clickable,o&&n.inline,i),onClick:s,onMouseDown:c,children:r});export{r as t};
-//# sourceMappingURL=BadgeButton-B7VZs_3e.js.map
